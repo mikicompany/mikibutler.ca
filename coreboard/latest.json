@@ -1,13 +1,20 @@
 {
-  "version": "0.3.11",
+  "version": "0.4.0",
   "page": "https://mikibutler.ca/coreboard/#install",
   "notes": [
-    "Zoom buttons",
-    "Smoother mini-map"
+    "Board files",
+    "Compare and overlay",
+    "Gesture practice"
   ],
-  "windows_installer": "https://mikibutler.ca/coreboard/downloads/0.3.11/CoreBoard-Setup-0.3.11.exe",
+  "windows_installer": "https://mikibutler.ca/coreboard/downloads/0.4.0/CoreBoard-Setup-0.4.0.exe",
   "notes_es": [
-    "Botones de zoom",
-    "Minimapa más suave"
+    "Archivos de tablero",
+    "Comparar y superponer",
+    "Práctica de gestos"
+  ],
+  "notes_ca": [
+    "Fitxers de tauler",
+    "Comparar i superposar",
+    "Pràctica de gestos"
   ]
 }
