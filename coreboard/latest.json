@@ -1,20 +1,20 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "page": "https://mikibutler.ca/coreboard/#install",
   "notes": [
-    "Board files",
-    "Compare and overlay",
-    "Gesture practice"
+    "Screen snip",
+    "Moving GIFs and video frames",
+    "Adjust pictures"
   ],
-  "windows_installer": "https://mikibutler.ca/coreboard/downloads/0.4.0/CoreBoard-Setup-0.4.0.exe",
+  "windows_installer": "https://mikibutler.ca/coreboard/downloads/0.5.0/CoreBoard-Setup-0.5.0.exe",
   "notes_es": [
-    "Archivos de tablero",
-    "Comparar y superponer",
-    "Práctica de gestos"
+    "Recorte de pantalla",
+    "GIF animados y fotogramas de vídeo",
+    "Ajustar imágenes"
   ],
   "notes_ca": [
-    "Fitxers de tauler",
-    "Comparar i superposar",
-    "Pràctica de gestos"
+    "Retall de pantalla",
+    "GIF animats i fotogrames de vídeo",
+    "Ajustar imatges"
   ]
 }
