@@ -1,20 +1,14 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1",
   "page": "https://mikibutler.ca/coreboard/#install",
   "notes": [
-    "Screen snip",
-    "Moving GIFs and video frames",
-    "Adjust pictures"
+    "Board previews"
   ],
-  "windows_installer": "https://mikibutler.ca/coreboard/downloads/0.5.0/CoreBoard-Setup-0.5.0.exe",
+  "windows_installer": "https://mikibutler.ca/coreboard/downloads/0.5.1/CoreBoard-Setup-0.5.1.exe",
   "notes_es": [
-    "Recorte de pantalla",
-    "GIF animados y fotogramas de vídeo",
-    "Ajustar imágenes"
+    "Vistas previas de los tableros"
   ],
   "notes_ca": [
-    "Retall de pantalla",
-    "GIF animats i fotogrames de vídeo",
-    "Ajustar imatges"
+    "Vistes prèvies dels taulers"
   ]
 }
