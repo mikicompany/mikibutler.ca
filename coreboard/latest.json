@@ -1,14 +1,26 @@
 {
-  "version": "0.5.1",
+  "version": "0.5.2",
   "page": "https://mikibutler.ca/coreboard/#install",
   "notes": [
-    "Board previews"
+    "Four more languages"
   ],
-  "windows_installer": "https://mikibutler.ca/coreboard/downloads/0.5.1/CoreBoard-Setup-0.5.1.exe",
+  "windows_installer": "https://mikibutler.ca/coreboard/downloads/0.5.2/CoreBoard-Setup-0.5.2.exe",
   "notes_es": [
-    "Vistas previas de los tableros"
+    "Cuatro idiomas más: alemán, francés, portugués y japonés"
   ],
   "notes_ca": [
-    "Vistes prèvies dels taulers"
+    "Quatre idiomes més: alemany, francès, portuguès i japonès"
+  ],
+  "notes_fr": [
+    "Quatre langues de plus : allemand, français, portugais et japonais"
+  ],
+  "notes_pt": [
+    "Mais quatro idiomas: alemão, francês, português e japonês"
+  ],
+  "notes_de": [
+    "Vier weitere Sprachen: Deutsch, Französisch, Portugiesisch und Japanisch"
+  ],
+  "notes_ja": [
+    "ドイツ語、フランス語、ポルトガル語、日本語の4言語を追加"
   ]
 }
