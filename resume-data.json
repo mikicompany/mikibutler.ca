@@ -23,9 +23,10 @@
     { "program": "", "school": "", "years": "" }
   ],
   "skills": [
-    "3D Modeling", "Digital Sculpting", "Environment Modeling", "Prop Modeling",
-    "High-poly Modeling", "Retopology", "Texture Baking", "Texturing",
-    "Digital Painting", "Digital Drawing", "3D Animation", "Stop-motion Animation"
+    "Modular Environments", "Trim Sheets", "Environment Modeling", "Digital Sculpting",
+    "Texture Baking", "Unreal Engine 5", "High-poly Modeling", "Retopology",
+    "Prop Modeling", "Texturing", "Digital Painting", "3D Animation",
+    "Digital Drawing", "Stop-motion Animation"
   ],
   "software": [
     "Unreal Engine", "Unity", "Substance 3D Painter", "Substance 3D Designer",
